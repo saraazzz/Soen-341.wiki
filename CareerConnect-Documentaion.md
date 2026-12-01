@@ -1,7 +1,3 @@
-Here is a complete, copy-paste-ready draft for your GitHub Wiki:
-
----
-
 # CareerConnect — Project Wiki
 
 ## 1. Project Overview
