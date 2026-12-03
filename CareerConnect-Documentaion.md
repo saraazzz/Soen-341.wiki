@@ -218,13 +218,5 @@ The workflow lives in `.github/workflows/` and runs on [TODO: push / pull reques
  
 ---
  
-## 10. Team & Contributions
-* **Sprint Planning & Logs:** See `Sprint planning.md`, `Contribution_Logs/`, and `AI_Log/` for sprint-by-sprint breakdowns, individual contributions, and AI usage records.
-* **Member responsibilities:**
- 
-| Member | Responsibilities across sprints |
-|---|---|
-| [TODO] | [TODO] |
- 
-* Commit counts, lines added/deleted, and activity over time: GitHub **Insights → Contributors**. Merged PRs and closed issues: **Insights → Pulse**.
+
  
